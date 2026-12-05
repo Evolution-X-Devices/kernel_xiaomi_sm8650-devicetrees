@@ -98,6 +98,15 @@
 		status = "ok";
 	};
 
+	mi_t1_chip {
+		compatible = "mdm,mi_t1_chip";
+		gpio-satellite-ctl = <&tlmm 145 0x0>;
+		gpio-wwan-wlan-1 = <&tlmm 6 0x0>;
+		gpio-wwan-wlan-2 = <&tlmm 147 0x0>;
+		gpio-qm13111 = <&tlmm 174 0x0>;
+		pinctrl-0 = <&t1_gpio_ctl>;
+	};
+
 	fingerprint_goodix {
 		compatible = "goodix,fingerprint";
 		fp_vdd_vreg-supply = <&L16B>;

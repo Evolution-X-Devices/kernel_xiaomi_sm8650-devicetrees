@@ -5,6 +5,21 @@
  */
 
 &tlmm {
+	/* Surge T1 antenna tuner */
+	t1_gpio_ctl: t1_gpio_ctl {
+		mux {
+			pins = "gpio145", "gpio147", "gpio6", "gpio174";
+			function = "gpio";
+		};
+
+		config {
+			pins = "gpio145", "gpio147", "gpio6", "gpio174";
+			drive-strength = <2>;
+			bias-disable;
+			output-enable;
+		};
+	};
+
 	/* Audio - Cirrus Logic CS35L43 SmartPA */
 	qupv3_hub_i2c4_sda_active: qupv3_hub_i2c4_sda_active {
 		mux {
