@@ -5,7 +5,7 @@
  */
 
 #include "pineapple-mtp.dtsi"
-#include "aurora-pinctrl.dtsi"
+#include "aurore-pinctrl.dtsi"
 #include <dt-bindings/regulator/qcom,rpmh-regulator-levels.h>
 #include <dt-bindings/clock/qcom,rpmh.h>
 #include <dt-bindings/interrupt-controller/irq.h>

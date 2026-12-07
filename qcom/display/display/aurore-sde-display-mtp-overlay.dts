@@ -1,6 +1,6 @@
 /dts-v1/;
 /plugin/;
-#include "aurora-sde-display.dtsi"
+#include "aurore-sde-display.dtsi"
 / {
 	model = "Qualcomm Technologies, Inc. Pineapple MTP";
 	compatible = "qcom,pineapple-mtp", "qcom,pineapple", "qcom,pineapplep-mtp", "qcom,pineapplep", "qcom,mtp";
